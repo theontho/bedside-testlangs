@@ -21,7 +21,13 @@ applies here as is.
 | `tools/shootout/` | measurement scripts: build times and disk use, idle cost, latency, TUI cost, lines of code |
 | `docs/SHOOTOUT.md` | the write-up and results; raw data in `docs/shootout/` |
 | `docs/PARITY.md`, `docs/COMPARISON.md`, `docs/BENCHMARKS.md` | the parity audit, the Zig vs Rust comparison, and the optimization benchmarks |
-| `site/` | the shootout pages (built from `docs/shootout/*.csv` by `.github/workflows/pages.yml`) |
+
+## Website
+
+The shootout pages are published from bedside, not from here:
+[theontho.github.io/bedside/shootout.html](https://theontho.github.io/bedside/shootout.html)
+(`site/` in bedside, built from bedside's `docs/shootout/`). A new
+measurement round lands its CSVs and page changes in bedside.
 
 ## Status
 
